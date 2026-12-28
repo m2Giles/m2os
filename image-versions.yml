@@ -100,12 +100,12 @@ images:
   - name: bazzite
     image: ghcr.io/ublue-os/bazzite-gnome-nvidia-open
     tag: stable
-    digest: sha256:0b77db8b72015490b9ec648aee213508f769b67e0a56270a820be1dc0ab0f02d
+    digest: sha256:9de5ab83592784d49a2715b522621c10699cdfe45c4acf7a92c0962cc1e9dcc6
 
   - name: bazzite-deck
     image: ghcr.io/ublue-os/bazzite-deck-gnome
     tag: stable
-    digest: sha256:c3717ec4fa01ed26befbe25a993548342c38bd7dd1013a8e752527a7bbbd0f3d
+    digest: sha256:5f48f93fafda7c0d5a7fd78b6568b7344644147d66cbe792e845cd46501f5d1e
 
   - name: bazzite-beta
     image: ghcr.io/ublue-os/bazzite-gnome-nvidia-open
