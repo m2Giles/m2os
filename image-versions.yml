@@ -89,12 +89,12 @@ images:
   - name: aurora-beta
     image: ghcr.io/ublue-os/aurora
     tag: latest
-    digest: sha256:9e658cdc6f9bdafcdbe2c908fc139e7f986e5c88dbdbe143ca890e0406bfb2d1
+    digest: sha256:8930998f634d8f140afe690ca3a6b4ce0941af001c4f05c472627d26ea1971dd
 
   - name: aurora-nvidia-beta
     image: ghcr.io/ublue-os/aurora-nvidia-open
     tag: latest
-    digest: sha256:4957479e825085f5a97c07120975c4ebb84513e756fea8c6443992c46bc44f04
+    digest: sha256:8984165fd0923c12b8d45569a4f6fa3039c3e8819dac0504474a0d26e09c94d0
 
   # Bazzite
   - name: bazzite
