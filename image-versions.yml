@@ -37,11 +37,11 @@ images:
   - name: akmods-nvidia-open-stable-45
     image: ghcr.io/ublue-os/akmods-nvidia-open
     tag: coreos-stable-45
-    digest: sha256:49f80c932b057a76010ced35b79dd4220b217a598ef35170a0ff39834aa56792
+    digest: sha256:7841135576ea2eb6d7d5dd42d2565c8e4a3103cbef3bdbc521640b8748cc2e18
   - name: akmods-zfs-stable-45
     image: ghcr.io/ublue-os/akmods-zfs
     tag: coreos-stable-45-x86_64
-    digest: sha256:bf07853746c0f9c80f39a72d5cf226fb0c2850befd4b04d81c002f08a5f60084
+    digest: sha256:6d4d2ab578780805676002ff05dca11a81f637edebcbcb3c542dd0cbbcc5b97e
 
   # Testing 45
   - name: akmods-testing-45
@@ -51,7 +51,7 @@ images:
   - name: akmods-nvidia-open-testing-45
     image: ghcr.io/ublue-os/akmods-nvidia-open
     tag: coreos-testing-45
-    digest: sha256:a070db0bbd70cee69b15dc3cc163b826e93913d6ff684fbf1655a0928c7ab7d8
+    digest: sha256:54708105dfa4ba3191f7c01a792fdfe4fd3afe1eceb12923e984c04061abd5db
   - name: akmods-zfs-testing-45
     image: ghcr.io/ublue-os/akmods-zfs
     tag: coreos-testing-45-x86_64
