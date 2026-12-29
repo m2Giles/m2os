@@ -79,12 +79,12 @@ images:
   - name: aurora
     image: ghcr.io/ublue-os/aurora
     tag: stable-daily
-    digest: sha256:2efe6af6acf1821d2f7d77f5e369c34f31754bf9213aa6e7300e4807caa063a4
+    digest: sha256:9c344f5112841683de9e944a92f8d509800861573486738e9b01bd4d3cab40dc
 
   - name: aurora-nvidia
     image: ghcr.io/ublue-os/aurora-nvidia-open
     tag: stable-daily
-    digest: sha256:93c977d22f9f5de6328a40a34627b6f295c7e9c25fd77f51c7174f6ceb1734f3
+    digest: sha256:0ab4e0785234e5e3a922b1bfd191063071e2a377d270b111599cb193804fdc33
 
   - name: aurora-beta
     image: ghcr.io/ublue-os/aurora
@@ -110,23 +110,23 @@ images:
   - name: bazzite-beta
     image: ghcr.io/ublue-os/bazzite-gnome-nvidia-open
     tag: testing
-    digest: sha256:81d3a717c8b9d464e6de16a107b39c4cc02c672f6ebd5d97bb2f7dd0ce9821ff
+    digest: sha256:9751ba0c20014be4ddf9b34077aeacf035c375ae460d260a6fc489ee7d5cffaf
 
   - name: bazzite-deck-beta
     image: ghcr.io/ublue-os/bazzite-deck-gnome
     tag: testing
-    digest: sha256:1efaf4cb1b0e054127d55aa9a9bd9dab46fbe3ea3707beb78081247c77058fe6
+    digest: sha256:6c09008650c9b2486efa793bb5fbbe2c99d4694b3d49493ae380b006199d335e
 
   # Bluefin
   - name: bluefin
     image: ghcr.io/ublue-os/bluefin
     tag: stable-daily
-    digest: sha256:fae7ffad70cc0da6edaabaf6db89a23bf1cec7c0241169c4731a0a6a998e6431
+    digest: sha256:48edb7654b72b370d5d4d9e50e965903a0958539015083538076b196bb82fb99
 
   - name: bluefin-nvidia
     image: ghcr.io/ublue-os/bluefin-nvidia-open
     tag: stable-daily
-    digest: sha256:207357198058c84fb553078679a20925f83c71d30ea88163eb00b14a7d9a90ee
+    digest: sha256:32b78d81997070458312d1b083c59046a01fed6750a87f4e7b59c32f3827e6d5
 
   - name: bluefin-beta
     image: ghcr.io/ublue-os/bluefin
