@@ -110,12 +110,12 @@ images:
   - name: bazzite-beta
     image: ghcr.io/ublue-os/bazzite-gnome-nvidia-open
     tag: testing
-    digest: sha256:9751ba0c20014be4ddf9b34077aeacf035c375ae460d260a6fc489ee7d5cffaf
+    digest: sha256:cc73a860f036f0d4e5c1f1518dd5b5ab050aa7d49f46a65caf3c32f2ded72e00
 
   - name: bazzite-deck-beta
     image: ghcr.io/ublue-os/bazzite-deck-gnome
     tag: testing
-    digest: sha256:6c09008650c9b2486efa793bb5fbbe2c99d4694b3d49493ae380b006199d335e
+    digest: sha256:15ff4f6f4205eefb11a4596a8afd09ce07319d1153e2cca61e6a89f0d92021e0
 
   # Bluefin
   - name: bluefin
